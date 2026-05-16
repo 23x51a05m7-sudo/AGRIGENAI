@@ -1,0 +1,110 @@
+Agriculture is the science and practice of cultivating soil, growing crops, and raising animals for food, fiber, medicinal plants, and other products used to sustain human life.
+
+Farmers use different agricultural methods depending on climate, soil type, water availability, and crop requirements.
+
+Major farming methods include:
+1. Organic Farming
+2. Precision Farming
+3. Subsistence Farming
+4. Commercial Farming
+5. Mixed Farming
+6. Dryland Farming
+7. Irrigation Farming
+
+Organic farming avoids synthetic fertilizers and pesticides. It focuses on natural compost, crop rotation, green manure, and biological pest control.
+
+Precision farming uses modern technologies such as drones, GPS systems, sensors, and AI to improve crop productivity and reduce waste.
+
+Crop rotation is the practice of growing different crops sequentially on the same field to maintain soil fertility and reduce pests.
+
+Common crops include rice, wheat, maize, cotton, sugarcane, millet, and pulses.
+
+Rice requires large amounts of water and grows best in clayey soil with warm temperatures.
+
+Wheat grows best in well-drained loamy soil and moderate temperatures.
+
+Maize requires fertile soil and moderate rainfall for proper growth.
+
+Soil fertility is important for crop productivity. Farmers use fertilizers and organic compost to improve soil nutrients.
+
+Nitrogen helps plant leaf growth.
+Phosphorus supports root development.
+Potassium improves overall plant health.
+
+Common fertilizers include:
+- Urea
+- DAP (Diammonium Phosphate)
+- Potash
+- NPK fertilizer
+
+Irrigation is the artificial application of water to crops.
+
+Types of irrigation systems:
+1. Drip Irrigation
+2. Sprinkler Irrigation
+3. Surface Irrigation
+4. Furrow Irrigation
+
+Drip irrigation saves water by delivering water directly to plant roots.
+
+Sprinkler irrigation distributes water like rainfall and is suitable for uneven land.
+
+Pests and diseases can damage crops and reduce productivity.
+
+Common crop diseases:
+- Leaf Spot
+- Powdery Mildew
+- Rust Disease
+- Bacterial Blight
+- Root Rot
+
+Common pest control methods:
+- Biological control
+- Chemical pesticides
+- Crop rotation
+- Natural predators
+
+Climate change affects agriculture through droughts, floods, rising temperatures, and irregular rainfall.
+
+Sustainable agriculture aims to meet current food needs without harming future generations.
+
+Farmers increasingly use AI and machine learning for:
+- disease prediction
+- weather forecasting
+- yield prediction
+- smart irrigation
+- fertilizer recommendation
+
+Agricultural drones help monitor crop health, irrigation levels, and pest infestation.
+
+Smart farming combines IoT sensors, AI, cloud computing, and data analytics to improve agricultural efficiency.
+
+Greenhouses allow crops to grow in controlled environmental conditions.
+
+Hydroponics is a method of growing plants without soil using nutrient-rich water.
+
+Soil testing helps determine nutrient deficiencies and improves fertilizer planning.
+
+Farmers should regularly monitor soil pH.
+
+Most crops grow well in soil pH between 6.0 and 7.5.
+
+Water conservation is essential in modern agriculture.
+
+Rainwater harvesting helps farmers store water for irrigation during dry seasons.
+
+Government agricultural schemes often support farmers through subsidies, crop insurance, and financial assistance.
+
+Integrated Pest Management (IPM) combines biological, cultural, and chemical methods to reduce pest damage while minimizing environmental impact.
+
+Post-harvest management includes storage, transportation, packaging, and preservation of agricultural products.
+
+Cold storage helps preserve fruits and vegetables and reduces spoilage.
+
+Weather forecasting plays a major role in agricultural planning and irrigation management.
+
+Artificial Intelligence in agriculture improves decision-making and productivity.
+
+Machine learning models can predict crop diseases based on leaf images and environmental conditions.
+
+Farm mechanization improves farming efficiency using tractors, harvesters, seed drills, and automated equipment.
